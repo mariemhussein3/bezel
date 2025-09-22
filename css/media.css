@@ -1,0 +1,31 @@
+/* sm */
+@media screen and (min-width: 640px){
+ 
+}
+/* md */
+@media screen and (min-width: 768px){
+  
+}
+/* lg */
+@media screen and (min-width: 1024px){
+ .gold{
+    bottom: 14px;
+    padding-bottom: 65px;
+         padding-top: 65px;
+ }
+     iframe{
+        height: 120vh;
+    }
+}
+/* xl */
+@media screen and (min-width: 1280px){
+     .container{ 
+        width: 75%;
+    }
+
+    
+}
+/* 2xl */
+@media screen and (min-width: 1536px){
+    
+}

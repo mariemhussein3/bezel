@@ -1,0 +1,610 @@
+body{
+    background-color: white;
+   
+}
+*{
+    color: white;
+        
+}
+*::selection{
+    background-color: black;
+}
+h1{
+    font-weight: 700;
+    font-size: 100px;
+    line-height: 125px;
+    font-family: "Poppins", sans-serif;
+}
+
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    display: inline;
+}
+.my-navbar{
+   
+    background-color: rgb(255, 255, 255);
+       padding: 0;
+         border-bottom: 1px solid  rgba(0, 0, 0, 0.08);
+}
+.my-navbar ul{
+    border-right: 1px solid rgba(0, 0, 0, 0.08);
+}
+.navbar-brand img{
+    width: 50%;
+}
+.my-nav-link {
+    padding: 30px 10px;
+     color: black;
+}
+.navbar-nav .nav-link.active{
+    color: #626262;
+}
+a.my-nav-link {
+    color: black;
+}
+a.my-nav-link:hover{
+     color: #626262;
+}
+.my-nav-link a{
+     font-weight: 500;
+    font-size: 13px;
+    line-height: 20px;
+    font-family: "Poppins", sans-serif;
+}
+.nav-icon li{
+    transition: all .5s;
+    color: white;
+}
+.nav-icon li:hover{
+   text-shadow: 0px 0px 8px rgba(36, 33, 33, 0.63);
+}
+.carousel-home{
+    background-image: url(imgs/bg-image-28.jpg);
+    background-position: center center;
+    background-size: cover;
+    height: 100vh;
+}
+.second-bg {
+    background-image: url(imgs/bg-image-29.jpg);
+}
+.title-carousel-home{
+    left: 50%;
+    transform: translatex(-50%);
+    bottom: 30%;
+    text-align: center;
+}
+.carousel-indicators [data-bs-target]
+{
+    width: 34px;
+    height: 2px;
+}
+.title-carousel-home h1{
+  opacity: 0;
+  animation: show 1s forwards;
+  animation-delay: 0.5s; 
+  transform: scale(.8); }
+.title-carousel-home p{
+  opacity: 0;
+  animation: show 1s  forwards;
+  animation-delay: 0.9s; 
+  transform: scale(.8); 
+}
+.title-carousel-home button{
+  opacity: 0;
+  animation: show 1s  forwards;
+  animation-delay: 1.5s; 
+  transform: scale(.8);    
+
+}
+
+@keyframes show {
+    0%{
+                   opacity: 1;
+  transform: scale(.9); 
+    }
+  100% {
+    opacity: 1;
+  transform: scale(1);
+  }
+}
+
+.title-carousel-home p{
+        font-weight: 400;
+    font-size: 18px;
+    line-height: 23px;
+    font-family: "Poppins", sans-serif;
+    color: white;
+}
+.title-carousel-home button{
+        font-weight: 600;
+    font-size: 14px;
+    line-height: 50px;
+    font-family: "Poppins", sans-serif;
+    border-radius: 5px;
+
+}
+button.read,
+button.hire{
+padding: 0px 30px;
+background-color: #00c3da;
+margin-right: 5px;
+border: 0;
+color: white;
+transition: all .5s;
+}
+button.contact,
+button.serv{
+    padding: 0px 30px;
+background-color: transparent;
+border:1px solid white;
+color: white;
+transition: all .5s;
+}
+button.read:hover,
+button.hire:hover{
+        background-color: #40E0F2;
+  transform: translatey(-1px);}
+button.contact:hover,
+button.serv:hover{
+        background-color: white;
+        color: black;
+  transform: translatey(-1px);}
+
+
+.arrow-home .fa-arrow-left,.arrow-home .fa-arrow-right{
+ border: 1px solid white;
+     border-left: 0;
+ color: white;
+     z-index: 1;
+         transition: all .5s ;
+}
+.arrow-home .fa-arrow-right::after,.arrow-home .fa-arrow-left::after
+ {
+    content: "";
+     position: absolute;
+    inset: 0;
+     width: 0;
+    background-color: white;
+     transition: all .5s ;
+    z-index: -1;
+}
+
+.arrow-home .fa-arrow-right:hover::after,.arrow-home .fa-arrow-left:hover::after
+{
+    width: 100%;
+
+}
+
+.arrow-home .fa-arrow-right:hover,
+.arrow-home .fa-arrow-left:hover{
+    color: black;
+
+}
+
+
+/* home */
+
+/* home */
+/*about*/
+.about{
+    border-bottom: 1px solid rgba(109, 106, 106, 0.227);
+    padding-bottom: 70px;
+}
+.about h5{
+       font-weight: 500;
+    font-size: 13px;
+    line-height: 17px;
+    color:rgb(31, 31, 31);
+ font-family: "Poppins", sans-serif;
+ letter-spacing: 1px;
+}
+.about p{
+       font-weight: 300;
+    font-size: 20px;
+    line-height: 36px;
+    color:rgb(120, 120, 120);
+ font-family: "Source Sans 3", sans-serif;}
+ .p-about span{
+    color: rgb(0, 195, 218)
+;
+}
+button.about{
+    background-color: transparent;
+    border: 1px rgba(128, 128, 128, 0.521) solid;
+    color: black;
+    padding: 0 28px;
+       font-size: 11px;
+    line-height: 46px;
+    transition: all .5s;
+     letter-spacing: 1px;
+
+}
+button.about:hover{
+    background-color: black;
+    color: white;
+}
+/* about */
+/* team */
+.Team{
+    margin: 70px 0;
+}
+.caption h2{
+            font-weight: 700;
+    font-size: 38px;
+    line-height: 49px;
+    font-family: "Poppins", sans-serif;
+    color: rgb(31, 31, 31);
+    margin-top: 25px;
+}
+
+.caption h3{
+    color: rgba(110, 108, 108, 0.144);
+    font-size: 80px;
+    font-weight: 700;
+        font-family: "Poppins", sans-serif;
+
+}
+.Team p{
+                font-weight: 400;
+    font-size: 18px;
+    line-height: 23px;
+ font-family: "Source Sans 3", sans-serif;
+     color: rgb(120, 120, 120);
+}
+.layer-Team{
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transform: translatey(5%);
+    background-color: rgba(0, 195, 218, 0.9);
+    transition: all .5s;
+}
+.position-relative:hover .layer-Team{
+     opacity: 1;
+    transform: translatey(0);
+}
+.icon-layer-Team{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+.text-layer{
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+}
+.layer-Team h6{
+           font-weight: 600;
+    font-size: 13px;
+    line-height: 17px;
+    font-family: "Poppins", sans-serif;
+    color: white;
+    margin-bottom: 0;
+}
+.layer-Team span{
+           font-weight: 400;
+    font-size: 12px;
+    line-height: 18px;
+    font-family: "Poppins", sans-serif;
+    color: white;
+}
+.icon-layer-Team i{
+    transition: all .5s;
+}
+.icon-layer-Team i:hover{
+    text-shadow: 0px 0px 6px rgba(255, 255, 255, 0.63);
+    transform: scale(1.01);
+}
+/*team*/
+/* Services */
+.Services{
+    background-color: #626262;
+    padding: 100px 0;
+}
+.Services h3{
+    font-size: 80px;
+    color: #ffffff12;
+}
+.Services li{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color:white;
+ font-family: "Source Sans 3", sans-serif;}
+.Services h5{
+               font-weight: 600;
+    font-size: 13px;
+    line-height: 17px;
+    font-family: "Poppins", sans-serif;
+    color: white;
+    letter-spacing: 2px;
+}
+.Services p{
+                 font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+  font-family: "Source Sans 3", sans-serif;
+  
+}
+.caption-Services h2{
+                   font-weight: 700;
+    font-size: 38px;
+    line-height: 49px;
+    font-family: "Poppins", sans-serif;
+    color: white;
+    margin-bottom: 0;
+}
+/* Services */
+/*  price*/
+.Pricing{
+    background-color: #F7F7F7;
+    padding: 70px 0;
+}
+.box-pricing {
+        background-color: white;
+            box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.05);
+        transition: all .5s;
+}
+.box-pricing:hover{
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.1);
+}
+.box-pricing span{
+    color: 
+rgb(31, 31, 31);
+        font-weight: 500;
+    font-size: 18px;
+    line-height: 32px;
+    font-family: "Poppins", sans-serif;
+
+}
+.box-pricing h5{
+        font-weight: 400;
+    font-size: 55px;
+    line-height: 72px;
+    color: 
+rgb(31, 31, 31);
+
+}
+.Pricing p.title-price{
+                    font-weight: 400;
+    font-size: 18px;
+    line-height: 23px;
+    color:
+rgb(120, 120, 120);
+ font-family: "Source Sans 3", sans-serif; 
+}
+.details-price li{
+        font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color:rgb(120, 120, 120);
+ font-family: "Source Sans 3", sans-serif;
+}
+.price{
+    border-bottom: 1px solid rgba(100, 100, 100, 0.076);
+}
+.gold{
+    padding: 48px 80px;
+    bottom: 0px;
+}
+.title-gold a{
+            font-weight: 500;
+    font-size: 9px;
+    line-height: 14px;
+    color: white;
+    background-color: #00C3DA;
+    display: inline-block;
+    padding: 5px 7px;
+    border-radius: 20px;
+    letter-spacing: 1px;
+}
+.box-pricing h6{
+                font-weight: 400;
+    font-size: 13px;
+    line-height: 17px;
+    color:
+rgb(31, 31, 31);
+ font-family: "Poppins", sans-serif; 
+}
+.gold .price .number{
+         font-weight: 500;
+    font-size: 55px;
+    line-height: 72px;
+    color:rgb(0, 195, 218);
+ font-family: "Poppins", sans-serif;
+}
+.gold .price .dolar{
+             font-weight: 400;
+    font-size: 18px;
+    line-height: 23px;
+    color:rgb(0, 195, 218);
+ font-family: "Poppins", sans-serif;
+}
+ .price .dolar{
+             font-weight: 400;
+    font-size: 18px;
+    line-height: 23px;
+    color:rgb(31, 31, 31);
+;
+ font-family: "Poppins", sans-serif;
+}
+ .price .number{
+         font-weight: 500;
+    font-size: 55px;
+    line-height: 72px;
+    color:
+rgb(31, 31, 31);
+ font-family: "Poppins", sans-serif;
+}
+button.sign{
+    background-color: #00c3da;
+    transition:all .5s;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+}
+button.sign:hover{
+     background-color: #40E0F2;
+    transform: translatey(-2px);
+}
+
+/*  price*/
+/*slider*/
+.slider{
+    /* padding-top: 70px; */
+    background-color: #F7F7F7;
+}
+#slider .carousel-indicators button{
+    border-radius: 50%;
+        width: 10px;
+    height: 10px;
+    background-color: #00c3da;
+}
+.box-slider img{
+    width: 100px;
+}
+.content-slider {
+    width: 55%;
+}
+.box-slider{
+    padding: 5px 60px 60px 60px;
+    box-shadow:0 15px 30px rgba(0, 0, 0, 0.05);
+    width: 80%;
+    margin: auto;
+
+}
+#slider .carousel-inner{
+    padding: 70px 0;
+}
+.arrow-slider-left{
+    right:85%;
+    top: 50%;
+    font-size: 30px;
+    line-height: 52px;
+    color: #787878;
+    transition: all .5s;
+}
+.arrow-slider-left:hover{
+     right:86%;
+    color: rgb(0, 195, 218)
+;
+}
+
+.arrow-slider-right{
+    left: 85%;
+    top: 50%;
+      font-size: 30px;
+    line-height: 10px;
+    color: #787878;
+        transition: all .5s;
+
+}
+.arrow-slider-right:hover{
+     left:86%;
+    color: rgb(0, 195, 218)
+;
+}
+.content-slider  h6{
+     font-weight: 500;
+    font-size: 13px;
+    line-height: 17px;
+    font-family: "Poppins", sans-serif;
+    color: rgb(31, 31, 31);
+    letter-spacing: 1px;
+
+}
+.content-slider h3{
+             font-weight: 700;
+    font-size: 24px;
+    line-height: 31px;
+    font-family: "Poppins", sans-serif;
+    color: rgb(31, 31, 31);
+
+}
+.content-slider span{
+             font-weight: 500;
+    font-size: 12px;
+    line-height: 18px;
+    font-family: "Poppins", sans-serif;
+    color: rgb(120, 120, 120);
+    letter-spacing:1px
+
+
+}
+.content-slider p{
+             font-weight: 300;
+    font-size: 18px;
+    line-height: 27px;
+ font-family: "Source Sans 3", sans-serif;
+    color: rgb(120, 120, 120);
+
+}
+/*slider*/
+
+
+/* conatct */
+
+.caption-contact h2{
+            font-weight: 700;
+    font-size: 38px;
+    line-height: 49px;
+    font-family: "Poppins", sans-serif;
+    color: rgb(31, 31, 31);
+        margin-top: 35px;
+
+}
+.caption-contact h3{
+        font-size: 80px;
+    font-weight: 700;
+        font-family: "Poppins", sans-serif;
+}
+
+label{
+                font-weight: 500;
+    font-size: 13px;
+    line-height: 20px;
+    font-family: "Poppins", sans-serif;
+    color: rgb(31, 31, 31);
+}
+.caption-contact h3{
+    color: rgba(110, 108, 108, 0.144);
+    font-size: 70px;
+}
+.my-form{
+    border-radius: 0;
+    padding: 14px;
+}
+.my-form:focus{
+    box-shadow: none;
+    border-color: none;
+    border:2px solid  black;
+}
+textarea{
+    resize: none;
+}
+.Contact p{
+                        font-weight: 400;
+    font-size: 18px;
+    line-height: 23px;
+    color:
+rgb(120, 120, 120);
+ font-family: "Source Sans 3", sans-serif; 
+}
+button.Send{
+padding: 12px 17px;
+border: 0;
+color: white;
+background-color: #00c3da;
+transition: all .5s;
+
+}
+button.Send:hover{
+        background-color: #40E0F2;
+    transform: translatey(-2px);
+}
+/* conatct */
+
+/* footer */
